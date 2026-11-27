@@ -1,0 +1,7 @@
+id,customer,category,quantity,unit_price
+P-101,Ana,REGULAR,2,45.50
+P-102,Luis,MEMBER,3,120.00
+P-103,Ana,MEMBER,1,85.00
+P-104,Marta,REGULAR,0,50.00
+P-105,Diego,OTHER,2,25.00
+P-102,Luis,MEMBER,1,30.00
